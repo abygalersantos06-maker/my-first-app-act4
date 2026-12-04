@@ -1,0 +1,27 @@
+.not-found {
+  text-align: center;
+}
+
+.code {
+  margin: 0;
+  color: #785564;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 5rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  margin-top: 8px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #785564;
+  color: #ffffff;
+  text-decoration: none;
+}

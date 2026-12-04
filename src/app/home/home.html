@@ -1,0 +1,35 @@
+<main class="resume">
+
+  <!-- HEADER COMPONENT -->
+  <app-header
+    [fullName]="fullName"
+    [location]="location"
+    [email]="email"
+    [phone]="phone"
+    [profile]="profile" />
+
+  <!-- PROFILE CARD COMPONENT -->
+  <app-profile-card />
+
+  <!-- SKILLS COMPONENT -->
+  <app-skills
+    [skills]="skills"
+    (skillSelected)="onSkillSelected($event)" />
+
+  <!-- ANGULAR INTERACTION -->
+  <section class="interaction">
+    <h2 class="section-title">Angular Interaction</h2>
+
+    @if (selectedSkill) {
+      <p>You selected: {{ selectedSkill }}</p>
+    } @else {
+      <p>Click one of your skills above to see your selection.</p>
+    }
+  </section>
+
+  <!-- FOOTER COMPONENT -->
+  <app-footer
+    [fullName]="fullName"
+    [proficiencies]="proficiencies" />
+
+</main>

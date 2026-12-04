@@ -1,0 +1,13 @@
+/* ANGULAR INTERACTION */
+.interaction {
+  padding: 25px;
+  margin: 35px 0;
+  background: #F1E6E4;
+  border: 1px solid #DFC5C5;
+  border-left: 4px solid #B98791;
+  border-radius: 8px;
+}
+
+.interaction p {
+  color: #59404E;
+}
